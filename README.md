@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="assets/hero.png" alt="Claude 100x mais barato â€” DeepSeek + Claude Code" width="900">
 </p>
 
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://inematds.github.io/deepclaudex/"><strong>ðŸŒ Acessar o curso â†’</strong></a>
+  <a href="https://linnoff88-dev.github.io/ Acessar o curso â†’</strong></a>
 </p>
 
 ---
@@ -28,9 +28,9 @@
 
 | Trilha | Foco | ConteÃºdo |
 | --- | --- | --- |
-| ðŸ¤” **[Conceito](https://inematds.github.io/deepclaudex/curso/trilha1/index.html)** | Por que e quando combinar modelos | 6 mÃ³dulos, 36 tÃ³picos, ~3h |
-| ðŸ› ï¸ **[ConfiguraÃ§Ã£o](https://inematds.github.io/deepclaudex/curso/trilha2/index.html)** | Setup, roteamento, prompts, revisÃ£o | 6 mÃ³dulos, 36 tÃ³picos, ~3h |
-| ðŸš€ **[Projetos](https://inematds.github.io/deepclaudex/curso/trilha3/index.html)** | 6 casos prÃ¡ticos passo a passo | 6 projetos, 36 tÃ³picos, ~4h |
+| ðŸ¤” **[Conceito](https://linnoff88-dev.github.io/ | Por que e quando combinar modelos | 6 mÃ³dulos, 36 tÃ³picos, ~3h |
+| ðŸ› ï¸ **[ConfiguraÃ§Ã£o](https://linnoff88-dev.github.io/ | Setup, roteamento, prompts, revisÃ£o | 6 mÃ³dulos, 36 tÃ³picos, ~3h |
+| ðŸš€ **[Projetos](https://linnoff88-dev.github.io/ | 6 casos prÃ¡ticos passo a passo | 6 projetos, 36 tÃ³picos, ~4h |
 
 ## Para quem Ã©
 
@@ -57,7 +57,7 @@ deepclaudex/
 
 ## LicenÃ§a
 
-ConteÃºdo educacional â€” INEMA.CLUB Â· 2026
+ConteÃºdo educacional â€” ARCKHÉ AI Â· 2026
 
 ---
 

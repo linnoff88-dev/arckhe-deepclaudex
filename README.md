@@ -45,7 +45,7 @@ HTML estêÂ¡tico com Tailwind via CDN, hospedado em GitHub Pages. SVGs ilust
 ## Estrutura
 
 ```
-deepclaudex/
+arckhe-deepclaudex/
 ê¢âÅê¢ââ¬ê¢ââ¬ index.html              # Landing
 ê¢âÅê¢ââ¬ê¢ââ¬ curso/
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ trilha1/index.html  # Conceito (Emerald)
@@ -62,6 +62,6 @@ ConteêÂºdo educacional ê¢â¬â ARCKHê AI êÂ· 2026
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
